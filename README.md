@@ -20,16 +20,6 @@
 - 🔌 **Hardware:** ESP32, Raspberry Pi, CircuitPython macropads, model train control panels
 - 🌐 **Networking:** OpenWrt / GL.iNet routers, reverse proxies, keeping things locked down
 
-### 🚀 Featured projects
-
-| Project | What it does | Stack |
-| --- | --- | --- |
-| [**contour-nightscout-bridge**](https://github.com/pandaboy6621/contour-nightscout-bridge) | ESP32-C3 bridge that reads a Contour Next One glucometer over BLE and uploads to Nightscout. Flash it from the browser [here](https://liyafixes.dev/contour-nightscout-bridge/). | C++ · ESP32 · BLE |
-| [**cairn**](https://github.com/pandaboy6621/cairn) | Back up, restore and sync your computer's setup (apps, packages, settings, Dock, fonts) across macOS, Windows and Linux | Swift |
-| [**threedy2.0**](https://github.com/pandaboy6621/threedy2.0) | Home Assistant card that shows 3D printer status and progress | TypeScript |
-| [**dexcom-g7-ns-uploader**](https://github.com/pandaboy6621/dexcom-g7-ns-uploader) | Pushes Dexcom G7 readings to Nightscout using pydexcom | Shell · Python |
-| [**mcpi-server-status**](https://github.com/pandaboy6621/mcpi-server-status) | Status page for Minecraft Pi Edition servers | Python |
-
 ### 📝 Latest from LiyaFixes
 
 <!-- BLOG-POST-LIST:START -->
