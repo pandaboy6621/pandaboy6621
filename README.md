@@ -23,11 +23,11 @@
 ### 📝 Latest from LiyaFixes
 
 <!-- BLOG-POST-LIST:START -->
-- [How to Send &quot;User Is Logging Into App&quot; Alerts from authentik to Discord](http://liyafixes.dev/posts/authentik-discord-login-notifications/)
-- [How to Protect Traefik Services with CrowdSec](http://liyafixes.dev/posts/crowdsec-traefik-setup/)
-- [How to Upgrade &lpar;and Set Up&rpar; authentik on Docker Compose Without Breaking Outposts](http://liyafixes.dev/posts/upgrade-authentik-docker/)
-- [How to Plan a CircuitPython Macropad Layout &lpar;with a Bongo Cat Screen&rpar;](http://liyafixes.dev/posts/circuitpython-macropad-shortcuts/)
-- [How to Run Phantom on a GL.iNet Router So Remote Minecraft Bedrock Servers Show Up as LAN Games](http://liyafixes.dev/posts/phantom-bedrock-glinet-router/)
+- [How to Send &quot;User Is Logging Into App&quot; Alerts from authentik to Discord](https://liyafixes.dev/posts/authentik-discord-login-notifications/)
+- [How to Protect Traefik Services with CrowdSec](https://liyafixes.dev/posts/crowdsec-traefik-setup/)
+- [How to Upgrade &lpar;and Set Up&rpar; authentik on Docker Compose Without Breaking Outposts](https://liyafixes.dev/posts/upgrade-authentik-docker/)
+- [How to Plan a CircuitPython Macropad Layout &lpar;with a Bongo Cat Screen&rpar;](https://liyafixes.dev/posts/circuitpython-macropad-shortcuts/)
+- [How to Run Phantom on a GL.iNet Router So Remote Minecraft Bedrock Servers Show Up as LAN Games](https://liyafixes.dev/posts/phantom-bedrock-glinet-router/)
 <!-- BLOG-POST-LIST:END -->
 
 <p align="right"><a href="https://liyafixes.dev/posts/">More posts →</a></p>
